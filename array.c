@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main(){
+    int n,i;
+    printf("\nEnter the size of array : ");
+    scanf("%d",&n);
+    int arr[n];
+    printf("Enter Array elements : ");
+    for( i=0 ; i<n;i++){
+        scanf("%d",&arr[i]);
+    }
+    printf("Array  is : ");
+    for(i=0;i<n;i++)
+        printf("%d ",arr[i]);
+    return 0;
+}

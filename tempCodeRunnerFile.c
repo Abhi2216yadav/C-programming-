@@ -1,0 +1,1 @@
+ printf("\nEnter 1st Number:");

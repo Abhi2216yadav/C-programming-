@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    FILE*fptr;
+    fptr=fopen("test1.text","r");
+    if(fptr!=NULL)
+    {
+        printf("File open successfully");
+        else
+        printf("File open unsuccessfully");
+    }
+    return 0;
+}

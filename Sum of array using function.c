@@ -1,0 +1,22 @@
+#include<stdio.h>
+void arrayadd(int[],int);
+int main()
+{
+    int a[100],i,size;
+    printf("\nEnter size of array:");
+    scanf("%d",&size);
+    for(i=0;i<size;i++)
+    {
+        printf("\nEnter number:");
+        scanf("%d",&a[i]);
+    }
+    arrayadd(a,size);
+    return 0;
+}
+void arrayadd(int a[],int size)
+{
+    int sum=0,i;
+    for(i=0;i<size;i++)
+        sum=sum+a[i];
+    printf("\nSum of array=%d",sum);
+}

@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+
+# Object files
+*.o
+
+# Build directories
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
